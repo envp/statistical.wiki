@@ -4,7 +4,7 @@ Statistical is a ruby gem that aims for providing a fast API to use for statisti
 
 ## Important Resources
 
-Here's a list of important documents & resources that we keep coming up with:
+Here's a list of important documents & resources that should likely help you get up to speed!
 
 * Introduction
 * Getting Started Guide
